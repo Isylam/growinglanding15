@@ -58,7 +58,7 @@ export function setReviews(data) {
     reviews = data;
     currentIndex = 0;
 
-    stopSlider(); // пустой массив или новые данные: старый интервал не нужен
+    stopSlider();
     renderSlide();
     startSlider();
 }

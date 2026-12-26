@@ -1,4 +1,4 @@
-// Задание 08. HTTP-методы. Сайт этот файл не импортирует.
+// 8
 // Запуск в Console:  (await import("./js/api-demo.js")).demo()
 import { requestJSON } from "./api.js";
 

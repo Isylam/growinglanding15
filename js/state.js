@@ -1,4 +1,3 @@
-// Задание 06. Общая функция состояний: loading, error, empty, success
 export function showState(section, state, message = "") {
     const status = document.querySelector("#" + section + "-status");
     const retry = document.querySelector("#" + section + "-retry");

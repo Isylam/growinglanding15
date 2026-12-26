@@ -1,4 +1,3 @@
-// Данные и блоки из лабораторных 6–10 и 14 (профиль, навыки, уровень, счётчик)
 const developer = {
     name: "Ичам",
     position: "JS-разработчик",
@@ -88,7 +87,7 @@ function getCategory(type) {
     }
 }
 
-// Лабораторная №7
+// Лаба 7
 function renderLevel() {
     const projectsCount = developer.projectCount;
     const experience = developer.monthsLearning;
@@ -161,7 +160,7 @@ function renderLevel() {
     setText("#t4-status", projectsCount >= 7 ? "Завершён" : "В разработке");
 }
 
-// Лабораторная №14: счётчик загрузок вкладки
+// Лаба 14
 function countVisit() {
     const visits = Number(sessionStorage.getItem("visits") ?? 0) + 1;
     sessionStorage.setItem("visits", String(visits));

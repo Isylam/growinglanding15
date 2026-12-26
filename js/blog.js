@@ -1,4 +1,4 @@
-// Задания 09–10. Blog: публикации, авторы и комментарии
+// 09–10
 import { requestJSON } from "./api.js";
 import { showState } from "./state.js";
 
@@ -14,7 +14,7 @@ let posts = [];
 let users = [];
 let limit = 6;
 let loading = false;
-// карточка создаётся один раз, поэтому комментарии не теряются при поиске
+
 const cards = new Map();
 
 function filterPosts(query, authorId) {

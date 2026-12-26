@@ -29,7 +29,6 @@ function createServiceCard(service, index) {
     card.appendChild(description);
     card.appendChild(arrow);
 
-    // лаба 13: кнопка «Заказать»
     const orderButton = document.createElement("button");
     orderButton.type = "button";
     orderButton.classList.add("order-button");

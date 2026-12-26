@@ -1,4 +1,4 @@
-// Задания 04–07: локальные JSON, рендер, состояния и Retry
+// 4–7
 import { loadJSON } from "./api.js";
 import { showState } from "./state.js";
 import { setProjects } from "./projects.js";
@@ -45,5 +45,4 @@ export async function reload() {
     }
 }
 
-// один обработчик для всех кнопок «Повторить», добавляется один раз
 retryButtons.forEach((button) => button.addEventListener("click", reload));

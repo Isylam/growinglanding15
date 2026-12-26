@@ -41,9 +41,3 @@ HTML, CSS, Vanilla JavaScript (ES Modules), Fetch API, JSONPlaceholder. Без R
 ```
 
 JSONPlaceholder только имитирует изменения и не сохраняет их.
-
-## Скриншоты
-
-![Главный экран](images/screenshot-main.png)
-
-![Проекты](images/screenshot-projects.png)
