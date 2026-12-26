@@ -6,7 +6,7 @@
     <title>Обо мне — Growing Landing</title>
     <link rel="stylesheet" href="css/about.css">
 </head>
-<body>
+<body id="top">
     <header class="header">
         <a class="logo" href="index.html">Growing <span>Landing</span></a>
         <input
@@ -15,11 +15,12 @@
             type="checkbox">
         <label for="menu-toggle" class="burger" aria-label="Открыть или закрыть меню"> ☰ </label>
         <nav class="menu">
-            <a href=".html">Главная</a>
-            <a href="index.html#catalog">Каталог</a>
-            <a href="index.html#about">О магазине</a>
-            <a href="index.html" class="active" aria-current="page">Обо мне</a>
-            <a href="index.html#contacts">Контакты</a>
+            <a href="#top">Главная</a>
+            <a href="#my-projects">Каталог</a>
+            <a href="#services">О магазине</a>
+            <a href="#about-me" class="active" aria-current="page">Обо мне</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact-section">Контакты</a>
         </nav>
         <button class="theme-toggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false">🌙</button>
         <button class="login-button">Войти</button>
@@ -71,7 +72,7 @@
             </div>
         </section>
 
-        <section class="info-section" aria-labelledby="info-title">
+        <section class="info-section" id="about-me" aria-labelledby="info-title">
             <h2 id="info-title">Информация обо мне</h2>
             <dl class="info">
                 <dt>Имя:</dt>
@@ -103,11 +104,15 @@
             <div id="skills-list" class="skills-list"></div>
         </section>
 
-        <section class="services-section" aria-labelledby="services-title">
+        <section class="services-section" id="services" aria-labelledby="services-title">
             <div class="section-head">
                 <h2 id="services-title">Чем я могу помочь</h2>
             </div>
-            <div class="cards" id="services-list"></div>
+            <p id="services-status" class="load-status" role="status" hidden></p>
+            <button id="services-retry" class="retry-button" type="button" hidden>Повторить</button>
+            <div id="services-content">
+                <div class="cards" id="services-list"></div>
+            </div>
         </section>
 
 
@@ -117,6 +122,9 @@
                 <p>Подборка учебных и практических работ</p>
             </div>
 
+            <p id="projects-status" class="load-status" role="status" hidden></p>
+            <button id="projects-retry" class="retry-button" type="button" hidden>Повторить</button>
+            <div id="projects-content">
             <div class="projects-controls">
                 <div class="project-search">
     <label for="project-search">Поиск проектов:</label>
@@ -172,6 +180,27 @@
 
             <div class="show-more-wrapper">
                 <button id="show-more" class="show-more-button" type="button">Показать ещё</button>
+            </div>
+            </div>
+        </section>
+
+        <section class="blog-section" id="blog" aria-labelledby="blog-title">
+            <div class="section-head">
+                <h2 id="blog-title">Blog</h2>
+                <p>Публикации из JSONPlaceholder</p>
+            </div>
+            <p id="blog-status" class="load-status" role="status" hidden></p>
+            <button id="blog-retry" class="retry-button" type="button" hidden>Повторить</button>
+            <div id="blog-content">
+                <div class="blog-controls">
+                    <input id="blog-search" type="search" placeholder="Поиск по заголовку" aria-label="Поиск по заголовку">
+                    <select id="blog-author" class="project-select" aria-label="Автор"></select>
+                </div>
+                <p id="blog-no-results" class="load-status" role="status" hidden>Ничего не найдено.</p>
+                <div id="blog-list" class="projects-grid blog-grid"></div>
+                <div class="show-more-wrapper">
+                    <button id="blog-more" class="show-more-button" type="button">Показать ещё</button>
+                </div>
             </div>
         </section>
 
@@ -276,6 +305,9 @@
                 <h2 id="reviews-title">Отзывы</h2>
                 <p>Учебные отзывы для лабораторной работы, не настоящие</p>
             </div>
+            <p id="reviews-status" class="load-status" role="status" hidden></p>
+            <button id="reviews-retry" class="retry-button" type="button" hidden>Повторить</button>
+            <div id="reviews-content">
             <div class="slider">
                 <button class="slider-prev" type="button" aria-label="Предыдущий отзыв">←</button>
                 <div class="slide" aria-live="polite">
@@ -286,6 +318,7 @@
                 <button class="slider-next" type="button" aria-label="Следующий отзыв">→</button>
             </div>
             <p id="review-counter" class="slider-counter">01 / 03</p>
+            </div>
         </section>
 
         <!-- ===== Лабораторная №7 ===== -->

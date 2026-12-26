@@ -23,11 +23,13 @@ function renderSlide() {
 }
 
 function nextSlide() {
+    if (reviews.length === 0) return;
     currentIndex = (currentIndex + 1) % reviews.length;
     renderSlide();
 }
 
 function prevSlide() {
+    if (reviews.length === 0) return;
     currentIndex = (currentIndex - 1 + reviews.length) % reviews.length;
     renderSlide();
 }
@@ -56,6 +58,7 @@ export function setReviews(data) {
     reviews = data;
     currentIndex = 0;
 
+    stopSlider(); // пустой массив или новые данные: старый интервал не нужен
     renderSlide();
     startSlider();
 }

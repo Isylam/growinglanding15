@@ -1,3 +1,5 @@
+import { readJSON, writeJSON } from "./storage.js";
+
 // Начало 12 лабы
 // 1
 let projects = [];
@@ -29,17 +31,8 @@ const allowedSorts = [...sortSelect.options].map(function (option) {
 });
 
 
-function readJSON(key, fallback) {
-    try {
-        const raw = localStorage.getItem(key);
-        return raw === null ? fallback : JSON.parse(raw);
-    } catch (error) {
-        return fallback;
-    }
-}
-
 function saveFilters() {
-    localStorage.setItem("filters", JSON.stringify({ category, technology, sortBy }));
+    writeJSON("filters", { category, technology, sortBy });
 }
 
 function restoreFilters() {
@@ -71,7 +64,7 @@ function toggleFavorite(id) {
         favorites.push(id);
     }
 
-    localStorage.setItem("favorites", JSON.stringify(favorites));
+    writeJSON("favorites", favorites);
     updateProjects();
 
     const sameHeart = projectsList.querySelector('[data-favorite-id="' + id + '"]');
@@ -346,6 +339,9 @@ clearSearchButton.addEventListener("click", function () {
 });
 
 // Конец 12 лабы
+
+// фильтры восстанавливаются до первого рендера
+restoreFilters();
 
 export function setProjects(data) {
     projects = data;

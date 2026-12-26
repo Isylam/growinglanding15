@@ -1,13 +1,15 @@
-export async function requestJSON(url, options = {}) {
+// Задание 03. Универсальная загрузка
+export async function requestJSON(url, options) {
     const response = await fetch(url, options);
 
+    // fetch не считает 404 или 500 ошибкой, поэтому проверяем сами
     if (!response.ok) {
-        throw new Error("Ошибка HTTP: " + response.status);
+        throw new Error("HTTP " + response.status);
     }
 
-    return await response.json();
+    return response.json();
 }
 
-export async function loadJSON(file) {
-    return await requestJSON(file);
+export function loadJSON(file) {
+    return requestJSON("./data/" + file);
 }

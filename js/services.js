@@ -1,4 +1,6 @@
 
+import { orderService } from "./form.js";
+
 function createServiceCard(service, index) {
     const card = document.createElement("article");
     card.classList.add("service-card");
@@ -26,6 +28,14 @@ function createServiceCard(service, index) {
     card.appendChild(title);
     card.appendChild(description);
     card.appendChild(arrow);
+
+    // лаба 13: кнопка «Заказать»
+    const orderButton = document.createElement("button");
+    orderButton.type = "button";
+    orderButton.classList.add("order-button");
+    orderButton.textContent = "Заказать";
+    orderButton.addEventListener("click", () => orderService(service.value));
+    card.appendChild(orderButton);
 
     return card;
 }
