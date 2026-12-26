@@ -1,0 +1,123 @@
+
+[
+    {
+        "id": 1,
+        "title": "Shop",
+        "description": "Главная страница интернет-магазина с каталогом товаров, акциями и удобной навигацией.",
+        "category": "shop",
+        "technologies": ["HTML", "CSS", "JavaScript"],
+        "rating": 5,
+        "year": 2026,
+        "image": "images/projects/shop.jpeg"
+    },
+    {
+        "id": 2,
+        "title": "Landing",
+        "description": "Одностраничный сайт для презентации продукта, его преимуществ и контактной информации.",
+        "category": "landing",
+        "technologies": ["HTML", "CSS"],
+        "rating": 4,
+        "year": 2025,
+        "image": "images/projects/landing.jpeg"
+    },
+    {
+        "id": 3,
+        "title": "Analytics",
+        "description": "Веб-приложение с панелью аналитики, графиками и основными показателями.",
+        "category": "app",
+        "technologies": ["HTML", "CSS", "JavaScript", "React"],
+        "rating": 5,
+        "year": 2026,
+        "image": "images/projects/analytics.jpeg"
+    },
+    {
+        "id": 4,
+        "title": "Travel",
+        "description": "Сайт туристического сервиса с направлениями путешествий, описаниями туров и заявкой на поездку.",
+        "category": "landing",
+        "technologies": ["HTML", "CSS", "JavaScript"],
+        "rating": 4,
+        "year": 2026,
+        "image": "images/projects/travel.jpeg"
+    },
+    {
+        "id": 5,
+        "title": "CRM",
+        "description": "Приложение для управления клиентами, задачами и взаимодействием с заказчиками.",
+        "category": "app",
+        "technologies": ["HTML", "CSS", "JavaScript", "React"],
+        "rating": 5,
+        "year": 2026,
+        "image": "images/projects/crm.jpeg"
+    },
+    {
+        "id": 6,
+        "title": "Portfolio",
+        "description": "Персональный сайт-портфолио с информацией об авторе, примерами работ и контактами.",
+        "category": "landing",
+        "technologies": ["HTML", "CSS"],
+        "rating": 4,
+        "year": 2025,
+        "image": "images/projects/portfolio.jpeg"
+    },
+    {
+        "id": 7,
+        "title": "Blog",
+        "description": "Сайт блога со статьями, тематическими разделами и карточками публикаций.",
+        "category": "landing",
+        "technologies": ["HTML", "CSS", "JavaScript"],
+        "rating": 5,
+        "year": 2026,
+        "image": "images/projects/blog.jpeg"
+    },
+    {
+        "id": 8,
+        "title": "App",
+        "description": "Универсальное веб-приложение с интерактивным интерфейсом и персональными настройками.",
+        "category": "app",
+        "technologies": ["HTML", "CSS", "JavaScript", "React"],
+        "rating": 4,
+        "year": 2025,
+        "image": "images/projects/app.jpeg"
+    },
+    {
+        "id": 9,
+        "title": "Education",
+        "description": "Интернет-магазин образовательных материалов и онлайн-курсов с каталогом и карточками продуктов.",
+        "category": "shop",
+        "technologies": ["HTML", "CSS", "JavaScript"],
+        "rating": 5,
+        "year": 2026,
+        "image": "images/projects/education.jpeg"
+    },
+    {
+        "id": 10,
+        "title": "Finance",
+        "description": "Интернет-магазин финансовых образовательных продуктов и полезных материалов по управлению бюджетом.",
+        "category": "shop",
+        "technologies": ["HTML", "CSS", "JavaScript", "React"],
+        "rating": 4,
+        "year": 2025,
+        "image": "images/projects/finance.jpeg"
+    },
+    {
+        "id": 11,
+        "title": "Game",
+        "description": "Магазин цифровых игр с каталогом, жанрами, описаниями и рейтингами.",
+        "category": "shop",
+        "technologies": ["HTML", "CSS", "JavaScript"],
+        "rating": 5,
+        "year": 2026,
+        "image": "images/projects/game.jpeg"
+    },
+    {
+        "id": 12,
+        "title": "Chat",
+        "description": "Чат-приложение для обмена сообщениями с контактами и историей переписки.",
+        "category": "app",
+        "technologies": ["HTML", "CSS", "JavaScript", "React"],
+        "rating": 4,
+        "year": 2026,
+        "image": "images/projects/chat.jpeg"
+    }
+]

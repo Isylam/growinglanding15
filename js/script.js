@@ -402,7 +402,7 @@ const projects = [
         technologies: ["HTML", "CSS", "JavaScript"],
         rating: 5,
         year: 2026,
-        image: "../images/projects/shop.jpeg"
+        image: "images/projects/shop.jpeg"
     },
     {
         id: 2,
@@ -412,7 +412,7 @@ const projects = [
         technologies: ["HTML", "CSS"],
         rating: 4,
         year: 2025,
-        image: "../images/projects/landing.jpeg"
+        image: "images/projects/landing.jpeg"
     },
     {
         id: 3,
@@ -422,7 +422,7 @@ const projects = [
         technologies: ["HTML", "CSS", "JavaScript", "React"],
         rating: 5,
         year: 2026,
-        image: "../images/projects/analytics.jpeg"
+        image: "images/projects/analytics.jpeg"
     },
     {
         id: 4,
@@ -432,7 +432,7 @@ const projects = [
         technologies: ["HTML", "CSS", "JavaScript"],
         rating: 4,
         year: 2026,
-        image: "../images/projects/travel.jpeg"
+        image: "images/projects/travel.jpeg"
     },
     {
         id: 5,
@@ -442,7 +442,7 @@ const projects = [
         technologies: ["HTML", "CSS", "JavaScript", "React"],
         rating: 5,
         year: 2026,
-        image: "../images/projects/crm.jpeg"
+        image: "images/projects/crm.jpeg"
     },
     {
         id: 6,
@@ -452,7 +452,7 @@ const projects = [
         technologies: ["HTML", "CSS"],
         rating: 4,
         year: 2025,
-        image: "../images/projects/portfolio.jpeg"
+        image: "images/projects/portfolio.jpeg"
     },
     {
         id: 7,
@@ -462,7 +462,7 @@ const projects = [
         technologies: ["HTML", "CSS", "JavaScript"],
         rating: 5,
         year: 2026,
-        image: "../images/projects/blog.jpeg"
+        image: "images/projects/blog.jpeg"
     },
     {
         id: 8,
@@ -472,7 +472,7 @@ const projects = [
         technologies: ["HTML", "CSS", "JavaScript", "React"],
         rating: 4,
         year: 2025,
-        image: "../images/projects/app.jpeg"
+        image: "images/projects/app.jpeg"
     },
     {
         id: 9,
@@ -482,7 +482,7 @@ const projects = [
         technologies: ["HTML", "CSS", "JavaScript"],
         rating: 5,
         year: 2026,
-        image: "../images/projects/education.jpeg"
+        image: "images/projects/education.jpeg"
     },
     {
         id: 10,
@@ -492,7 +492,7 @@ const projects = [
         technologies: ["HTML", "CSS", "JavaScript", "React"],
         rating: 4,
         year: 2025,
-        image: "../images/projects/finance.jpeg"
+        image: "images/projects/finance.jpeg"
     },
     {
         id: 11,
@@ -502,7 +502,7 @@ const projects = [
         technologies: ["HTML", "CSS", "JavaScript"],
         rating: 5,
         year: 2026,
-        image: "../images/projects/game.jpeg"
+        image: "images/projects/game.jpeg"
     },
     {
         id: 12,
@@ -512,7 +512,7 @@ const projects = [
         technologies: ["HTML", "CSS", "JavaScript", "React"],
         rating: 4,
         year: 2026,
-        image: "../images/projects/chat.jpeg"
+        image: "images/projects/chat.jpeg"
     }
 ];
 
